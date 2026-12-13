@@ -1,0 +1,38 @@
+Reference,Qty,Value,Description,Footprint,MANUFACTURER,Distributor,Distributor P/N
+RPi hat,,,,,,,
+A1,1,Breakout_DRV8825,"Breakout Board, Stepper Driver DRV8825",Module:Pololu_Breakout-16_15.2x20.3mm,,DigiKey,2183-2133-ND
+C1,1,100uF,"Polarized capacitor, aluminum electrolytic, 35V",Capacitor_SMD:CP_Elec_6.3x7.7,,DigiKey,PCE3836CT-ND
+C2,1,100nF,Unpolarized capacitor,Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,,DigiKey,1276-1003-1-ND
+C3,1,10uF,Unpolarized capacitor,Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,,DigiKey,1276-1804-1-ND
+J1,1,B6B-XH-A,,Connector:JST_B6B-XH-A,,DigiKey,455-2271-ND
+J2,1,S5B-XH-A,,Connector:JST_S5B-XH-A,,DigiKey,455-2242-ND
+J3,1,S2B-XH-A,,Connector_JST:JST_XH_S2B-XH-A_1x02_P2.50mm_Horizontal,,DigiKey,455-2257-ND
+J4,1,Raspberry_Pi_2_3,expansion header for Raspberry Pi 2 & 3,Connector_PinHeader_2.54mm:PinHeader_2x20_P2.54mm_Vertical,,DigiKey,S7123-ND
+J5,1,Screw_Terminal_01x03,"Generic screw terminal, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)",Connector:PHOENIX_1935174,,DigiKey,277-1578-ND
+J6,1,S4B-XH-ALFSN,,Connector:CONN_S4B-XH-ALFSN_JST,,DigiKey,455-2243-ND
+Q1,1,BSS138,"50V Vds, 0.22A Id, N-Channel MOSFET, SOT-23",Package_TO_SOT_SMD:SOT-23,,DigiKey,BSS138CT-ND
+R3,1,100,"Resistor, US symbol",Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,,DigiKey,311-100CRCT-ND
+R6,1,4k7,"Resistor, US symbol",Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,,DigiKey,311-4.70KCRCT-ND
+U1,1,LD1117S33CTR,,Package_SO:SOT-223_STM_LD1117S33CTR,,DigiKey,497-1241-1-ND
+Touchboard,,,,,,,
+"C1,C2",2,100nF,Unpolarized capacitor,,,DigiKey,1276-1003-1-ND
+"D1,D2,D3,D4,D5",5,QBLP617-IW,,,QT Brigthtek,DigiKey,1516-1080-1-ND
+J1,1,S6B-XH-A,,,,DigiKey,455-2236-ND
+"R1,R2,R3,R4,R5,R7,R8",7,4.7k,"Resistor, US symbol",,,DigiKey,311-4.70KCRCT-ND
+R6,1,1k,"Resistor, US symbol",,,DigiKey,311-1.00KCRCT-ND
+U1,1,AT42QT1070-S,"Seven-key Touch Sensor IC, SOIC-14",,,DigiKey,AT42QT1070-SSURCT-ND
+U2,1,TLC59116IPWR,,,,DigiKey,296-23354-1-ND
+External components,,,,,,,
+,1,,White stage light LED,,,,
+,1,HY-PJ019,"Switching power supply, 5V/12V/24V outputs",,Arcity,,
+,1,17HS15-1504S-X1,"NEMA 17 bipolar stepper motor, 45Ncm, 1.5A/phase, 1.8 deg, 4-wire with 1m cable (hat J6)",,STEPPERONLINE,Amazon,B07KZQ77VH
+,1,Raspberry Pi 3 Model B+,Single-board computer (hat plugs into its 40-pin header),,Raspberry Pi,DigiKey,2648-SC0073-ND
+,1,B0506,"OV2710 2MP IR-Cut USB camera module, day/night with IR LEDs, 38x38mm, 5V 300mA max",,Arducam,DigiKey,4679-B0506-ND
+,1,Adafruit 2167,"IR break-beam sensor pair, 3mm LEDs, open-collector output, 3.3-5V (hat J2)",,Adafruit,DigiKey,2167-ND
+,1,Network router,Optional,,,,
+,2,Ethernet cable,Optional,,,,
+,2,XHP-6,"JST XH 6-pin plug housing, mates with B6B-XH-A (hat J1) and S6B-XH-A (touchboard J1)",,JST,DigiKey,455-2218-ND
+,1,XHP-5,"JST XH 5-pin plug housing, mates with S5B-XH-A (hat J2)",,JST,DigiKey,455-2268-ND
+,1,XHP-4,"JST XH 4-pin plug housing, mates with S4B-XH-ALFSN (hat J6)",,JST,DigiKey,455-2267-ND
+,1,XHP-2,"JST XH 2-pin plug housing, mates with S2B-XH-A (hat J3)",,JST,DigiKey,455-2266-ND
+,23,SXH-001T-P0.6,"JST XH crimp contact for XHP housings, 22-28 AWG",,JST,DigiKey,455-1135-1-ND
