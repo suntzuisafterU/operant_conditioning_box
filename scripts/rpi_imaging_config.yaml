@@ -1,0 +1,62 @@
+# Raspberry Pi Imaging Configuration
+# This file contains sensitive information (WiFi credentials) and should not be committed to git
+
+# Hostname configuration
+hostname:
+  pattern: "box-{id}"  # {id} will be replaced with device identifier (e.g., "01")
+
+# WiFi network configuration
+# SSIDs and passwords can be read from .env (recommended).
+wifi:
+  # Regulatory domain. Must be set or Wi-Fi may be rfkill-blocked on first boot.
+  # Examples: "US", "CA", "GB"
+  country: "CA"
+  networks:
+    - ssid_env: "WIFI_SSID_1"          # Environment variable name in .env file
+      password_env: "WIFI_PASSWORD_1"  # Environment variable name in .env file
+      priority: 1  # Higher priority (tried first)
+    # Optional second network:
+    # - ssid_env: "WIFI_SSID_2"
+    #   password_env: "WIFI_PASSWORD_2"
+    #   priority: 2
+
+# Git repository configuration
+git:
+  repository_url: "https://github.com/suntzuisafterU/operant_conditioning_box.git"  # From git remote origin
+  default_commit: "main"  # Can be branch name, commit hash, or tag
+  install_path: "/home/pi/RATS"  # Where to clone the repository
+  # Optional: if the repo is private, provide a GitHub token via an env var in .env
+  # Example: token_env: "GITHUB_TOKEN"
+  token_env: "GITHUB_TOKEN"
+
+# SSH configuration
+ssh:
+  enable: true
+  # Optional: Path to public key file for passwordless SSH
+  # public_key_path: "/path/to/id_rsa.pub"
+
+# Service configuration
+service:
+  name: "rats-box-server"
+  user: "pi"
+  working_directory: "/home/pi/RATS/src"  # Where the service runs from
+  # Command to run the server (will use python3 -m box_server.main)
+  # This can be overridden if needed
+
+# Ethernet static IP configuration (for standalone switches without DHCP)
+# If not set, Pi will use DHCP or link-local addressing
+# IP will be auto-generated based on device ID: {base_ip}.{2 + device_id}
+# Example: device_id "01" -> 192.168.7.3, device_id "02" -> 192.168.7.4
+# ethernet:
+#   base_ip: "192.168.7"       # Base IP address (without last octet)
+#   gateway: "192.168.7.1"     # Gateway IP (usually your computer's IP on the switch)
+#   netmask: "24"              # Network mask in CIDR notation (24 = 255.255.255.0)
+#   ip_offset: 2               # Offset for device IPs (device_id "01" = base_ip.2+1 = 192.168.7.3)
+
+# System configuration
+system:
+  # Default Raspberry Pi OS image (will be downloaded if not cached)
+  # Raspberry Pi 3B+ supports both 32-bit and 64-bit; 64-bit recommended for better performance
+  os_image: "Raspberry Pi OS Lite (64-bit)"  # or "Raspberry Pi OS (64-bit)" for desktop, or "Raspberry Pi OS Lite (32-bit)" for 32-bit
+  # Timezone (optional, defaults to UTC)
+  timezone: "America/Regina"  # Regina, Saskatchewan timezone

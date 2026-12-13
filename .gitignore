@@ -1,0 +1,46 @@
+.env
+
+# Python
+**/__pycache__
+**/*.pyc
+
+# Logs
+*.log
+!src/control_task_user_scripts/test/golden_logs/**/*.log
+src/control_task_user_scripts/test/test_logs/
+
+# Drawio temp
+.$software-control-system-design.drawio.dtmp
+
+# Editor / IDE / AI tool config
+.vscode/
+.idea/
+.claude/
+.cursor/
+
+# Misc
+Blink/
+node_modules/
+params_file
+tags
+tags.lock
+tags.temp
+.pytest_cache/
+
+# Build artifacts — distributed via GitHub Releases
+box_server_go/build/
+cli_client_go/build/
+gui_client_go/build/
+gui_client_go/fyne-cross/
+
+# Compiled binaries in source dirs
+cli_client_go/rats_cli_client
+event_log_parsing_go/event_log_parser
+
+# Large downloaded toolchains / SDKs — do not commit
+**/*.tar.gz
+**/*.dmg
+gui_client_go/SDKs/
+
+# Copyrighted papers — do not redistribute
+docs/papers/

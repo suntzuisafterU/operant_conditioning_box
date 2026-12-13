@@ -1,0 +1,5 @@
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Custom touch pad list provided: [0, 1]
+TIMESTAMP - FakeTaskScriptAPI - ERROR - touch_pad_i_list provided but length does not match self.num_trials: len(touch_pad_i_list)=2 self.num_trials=3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Custom touch pad list provided: [0, 5, 2]
+TIMESTAMP - FakeTaskScriptAPI - ERROR - touch_pad_i_list has invalid values. All values should be integers [0, 4]. touch_pad_i_list=[0, 5, 2]
+ INFO - Script parameters: allow_multiple_touches=True, touch_task_timeout=10.0, food_reward_amount=45.0, num_trials=3, inter_trial_interval=0.01

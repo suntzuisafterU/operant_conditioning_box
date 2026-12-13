@@ -1,0 +1,1055 @@
+TIMESTAMP - events - INFO - session_02_training started
+TIMESTAMP - events - INFO - Session started for mouse_id: test_mouse_session_02_training
+TIMESTAMP - events - INFO - Script parameters: allow_multiple_touches=True, touch_task_timeout=10.0, food_reward_amount=45.0, num_trials=100, inter_trial_interval=0.01
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Custom touch pad list provided: [4, 4, 4, 3, 1, 3, 4, 3, 3, 2, 3, 4, 3, 2, 0, 0, 1, 1, 2, 0, 0, 3, 2, 3, 1, 2, 4, 2, 3, 3, 4, 2, 0, 0, 4, 0, 4, 4, 3, 1, 3, 3, 0, 4, 4, 2, 4, 0, 3, 3, 4, 2, 3, 2, 3, 2, 3, 3, 2, 4, 1, 4, 0, 1, 0, 3, 0, 2, 4, 4, 3, 3, 3, 2, 3, 1, 4, 3, 3, 0, 0, 2, 3, 0, 2, 3, 0, 3, 3, 3, 0, 4, 0, 3, 0, 2, 2, 1, 2, 4]
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Giving initial food reward to establish food dispenser location
+TIMESTAMP - events - INFO - Took 0.02 seconds to give 45.0 amount of wet food
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Initial food reward completed, starting trial loop
+TIMESTAMP - events - INFO - Started trial 1 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 1: Selected touch pad 4
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 1: Sending touch task to pad 4
+TIMESTAMP - events - INFO - correct touch event. Recieved touch on index 4 with latency 0.02. Expected index 4
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 1: Touch task completed, result=4
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 1: Correct touch detected, giving food reward
+TIMESTAMP - events - INFO - Took 0.01 seconds to give 45.0 amount of wet food
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 1: Food reward completed
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 1: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 1: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 2 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 2: Selected touch pad 4
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 2: Sending touch task to pad 4
+TIMESTAMP - events - INFO - correct touch event. Recieved touch on index 4 with latency 0.02. Expected index 4
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 2: Touch task completed, result=4
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 2: Correct touch detected, giving food reward
+TIMESTAMP - events - INFO - Took 0.02 seconds to give 45.0 amount of wet food
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 2: Food reward completed
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 2: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 2: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 3 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 3: Selected touch pad 4
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 3: Sending touch task to pad 4
+TIMESTAMP - events - INFO - correct touch event. Recieved touch on index 4 with latency 0.02. Expected index 4
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 3: Touch task completed, result=4
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 3: Correct touch detected, giving food reward
+TIMESTAMP - events - INFO - Took 0.01 seconds to give 45.0 amount of wet food
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 3: Food reward completed
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 3: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 3: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 4 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 4: Selected touch pad 3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 4: Sending touch task to pad 3
+TIMESTAMP - events - INFO - correct touch event. Recieved touch on index 3 with latency 0.01. Expected index 3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 4: Touch task completed, result=3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 4: Correct touch detected, giving food reward
+TIMESTAMP - events - INFO - Took 0.01 seconds to give 45.0 amount of wet food
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 4: Food reward completed
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 4: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 4: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 5 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 5: Selected touch pad 1
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 5: Sending touch task to pad 1
+TIMESTAMP - events - INFO - correct touch event. Recieved touch on index 1 with latency 0.01. Expected index 1
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 5: Touch task completed, result=1
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 5: Correct touch detected, giving food reward
+TIMESTAMP - events - INFO - Took 0.01 seconds to give 45.0 amount of wet food
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 5: Food reward completed
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 5: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 5: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 6 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 6: Selected touch pad 3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 6: Sending touch task to pad 3
+TIMESTAMP - events - INFO - correct touch event. Recieved touch on index 3 with latency 0.02. Expected index 3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 6: Touch task completed, result=3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 6: Correct touch detected, giving food reward
+TIMESTAMP - events - INFO - Took 0.02 seconds to give 45.0 amount of wet food
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 6: Food reward completed
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 6: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 6: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 7 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 7: Selected touch pad 4
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 7: Sending touch task to pad 4
+TIMESTAMP - events - INFO - correct touch event. Recieved touch on index 4 with latency 0.03. Expected index 4
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 7: Touch task completed, result=4
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 7: Correct touch detected, giving food reward
+TIMESTAMP - events - INFO - Took 0.01 seconds to give 45.0 amount of wet food
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 7: Food reward completed
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 7: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 7: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 8 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 8: Selected touch pad 3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 8: Sending touch task to pad 3
+TIMESTAMP - events - INFO - incorrect touch event. Recieved touch on index 0 with latency 0.02. Expected index 3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 8: Touch task completed, result=0
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 8: Incorrect or no touch (expected 3, got 0), no punishment in training mode
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 8: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 8: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 9 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 9: Selected touch pad 3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 9: Sending touch task to pad 3
+TIMESTAMP - events - INFO - correct touch event. Recieved touch on index 3 with latency 0.03. Expected index 3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 9: Touch task completed, result=3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 9: Correct touch detected, giving food reward
+TIMESTAMP - events - INFO - Took 0.02 seconds to give 45.0 amount of wet food
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 9: Food reward completed
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 9: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 9: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 10 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 10: Selected touch pad 2
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 10: Sending touch task to pad 2
+TIMESTAMP - events - INFO - incorrect touch event. Recieved touch on index 3 with latency 0.01. Expected index 2
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 10: Touch task completed, result=3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 10: Incorrect or no touch (expected 2, got 3), no punishment in training mode
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 10: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 10: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 11 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 11: Selected touch pad 3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 11: Sending touch task to pad 3
+TIMESTAMP - events - INFO - incorrect touch event. Recieved touch on index 2 with latency 0.01. Expected index 3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 11: Touch task completed, result=2
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 11: Incorrect or no touch (expected 3, got 2), no punishment in training mode
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 11: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 11: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 12 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 12: Selected touch pad 4
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 12: Sending touch task to pad 4
+TIMESTAMP - events - INFO - correct touch event. Recieved touch on index 4 with latency 0.02. Expected index 4
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 12: Touch task completed, result=4
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 12: Correct touch detected, giving food reward
+TIMESTAMP - events - INFO - Took 0.01 seconds to give 45.0 amount of wet food
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 12: Food reward completed
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 12: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 12: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 13 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 13: Selected touch pad 3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 13: Sending touch task to pad 3
+TIMESTAMP - events - INFO - correct touch event. Recieved touch on index 3 with latency 0.01. Expected index 3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 13: Touch task completed, result=3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 13: Correct touch detected, giving food reward
+TIMESTAMP - events - INFO - Took 0.01 seconds to give 45.0 amount of wet food
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 13: Food reward completed
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 13: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 13: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 14 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 14: Selected touch pad 2
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 14: Sending touch task to pad 2
+TIMESTAMP - events - INFO - correct touch event. Recieved touch on index 2 with latency 0.02. Expected index 2
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 14: Touch task completed, result=2
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 14: Correct touch detected, giving food reward
+TIMESTAMP - events - INFO - Took 0.01 seconds to give 45.0 amount of wet food
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 14: Food reward completed
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 14: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 14: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 15 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 15: Selected touch pad 0
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 15: Sending touch task to pad 0
+TIMESTAMP - events - INFO - correct touch event. Recieved touch on index 0 with latency 0.01. Expected index 0
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 15: Touch task completed, result=0
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 15: Correct touch detected, giving food reward
+TIMESTAMP - events - INFO - Took 0.02 seconds to give 45.0 amount of wet food
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 15: Food reward completed
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 15: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 15: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 16 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 16: Selected touch pad 0
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 16: Sending touch task to pad 0
+TIMESTAMP - events - INFO - correct touch event. Recieved touch on index 0 with latency 0.03. Expected index 0
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 16: Touch task completed, result=0
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 16: Correct touch detected, giving food reward
+TIMESTAMP - events - INFO - Took 0.02 seconds to give 45.0 amount of wet food
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 16: Food reward completed
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 16: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 16: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 17 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 17: Selected touch pad 1
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 17: Sending touch task to pad 1
+TIMESTAMP - events - INFO - correct touch event. Recieved touch on index 1 with latency 0.01. Expected index 1
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 17: Touch task completed, result=1
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 17: Correct touch detected, giving food reward
+TIMESTAMP - events - INFO - Took 0.01 seconds to give 45.0 amount of wet food
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 17: Food reward completed
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 17: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 17: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 18 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 18: Selected touch pad 1
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 18: Sending touch task to pad 1
+TIMESTAMP - events - INFO - incorrect touch event. Recieved touch on index 4 with latency 0.03. Expected index 1
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 18: Touch task completed, result=4
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 18: Incorrect or no touch (expected 1, got 4), no punishment in training mode
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 18: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 18: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 19 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 19: Selected touch pad 2
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 19: Sending touch task to pad 2
+TIMESTAMP - events - INFO - incorrect touch event. Recieved touch on index 1 with latency 0.01. Expected index 2
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 19: Touch task completed, result=1
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 19: Incorrect or no touch (expected 2, got 1), no punishment in training mode
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 19: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 19: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 20 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 20: Selected touch pad 0
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 20: Sending touch task to pad 0
+TIMESTAMP - events - INFO - incorrect touch event. Recieved touch on index 2 with latency 0.02. Expected index 0
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 20: Touch task completed, result=2
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 20: Incorrect or no touch (expected 0, got 2), no punishment in training mode
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 20: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 20: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 21 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 21: Selected touch pad 0
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 21: Sending touch task to pad 0
+TIMESTAMP - events - INFO - incorrect touch event. Recieved touch on index 2 with latency 0.03. Expected index 0
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 21: Touch task completed, result=2
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 21: Incorrect or no touch (expected 0, got 2), no punishment in training mode
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 21: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 21: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 22 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 22: Selected touch pad 3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 22: Sending touch task to pad 3
+TIMESTAMP - events - INFO - correct touch event. Recieved touch on index 3 with latency 0.02. Expected index 3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 22: Touch task completed, result=3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 22: Correct touch detected, giving food reward
+TIMESTAMP - events - INFO - Took 0.01 seconds to give 45.0 amount of wet food
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 22: Food reward completed
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 22: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 22: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 23 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 23: Selected touch pad 2
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 23: Sending touch task to pad 2
+TIMESTAMP - events - INFO - correct touch event. Recieved touch on index 2 with latency 0.02. Expected index 2
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 23: Touch task completed, result=2
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 23: Correct touch detected, giving food reward
+TIMESTAMP - events - INFO - Took 0.01 seconds to give 45.0 amount of wet food
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 23: Food reward completed
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 23: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 23: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 24 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 24: Selected touch pad 3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 24: Sending touch task to pad 3
+TIMESTAMP - events - INFO - correct touch event. Recieved touch on index 3 with latency 0.02. Expected index 3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 24: Touch task completed, result=3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 24: Correct touch detected, giving food reward
+TIMESTAMP - events - INFO - Took 0.02 seconds to give 45.0 amount of wet food
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 24: Food reward completed
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 24: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 24: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 25 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 25: Selected touch pad 1
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 25: Sending touch task to pad 1
+TIMESTAMP - events - INFO - correct touch event. Recieved touch on index 1 with latency 0.02. Expected index 1
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 25: Touch task completed, result=1
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 25: Correct touch detected, giving food reward
+TIMESTAMP - events - INFO - Took 0.01 seconds to give 45.0 amount of wet food
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 25: Food reward completed
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 25: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 25: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 26 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 26: Selected touch pad 2
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 26: Sending touch task to pad 2
+TIMESTAMP - events - INFO - incorrect touch event. Recieved touch on index 1 with latency 0.01. Expected index 2
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 26: Touch task completed, result=1
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 26: Incorrect or no touch (expected 2, got 1), no punishment in training mode
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 26: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 26: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 27 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 27: Selected touch pad 4
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 27: Sending touch task to pad 4
+TIMESTAMP - events - INFO - correct touch event. Recieved touch on index 4 with latency 0.01. Expected index 4
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 27: Touch task completed, result=4
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 27: Correct touch detected, giving food reward
+TIMESTAMP - events - INFO - Took 0.02 seconds to give 45.0 amount of wet food
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 27: Food reward completed
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 27: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 27: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 28 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 28: Selected touch pad 2
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 28: Sending touch task to pad 2
+TIMESTAMP - events - INFO - correct touch event. Recieved touch on index 2 with latency 0.01. Expected index 2
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 28: Touch task completed, result=2
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 28: Correct touch detected, giving food reward
+TIMESTAMP - events - INFO - Took 0.02 seconds to give 45.0 amount of wet food
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 28: Food reward completed
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 28: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 28: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 29 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 29: Selected touch pad 3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 29: Sending touch task to pad 3
+TIMESTAMP - events - INFO - incorrect touch event. Recieved touch on index 0 with latency 0.02. Expected index 3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 29: Touch task completed, result=0
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 29: Incorrect or no touch (expected 3, got 0), no punishment in training mode
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 29: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 29: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 30 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 30: Selected touch pad 3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 30: Sending touch task to pad 3
+TIMESTAMP - events - INFO - correct touch event. Recieved touch on index 3 with latency 0.03. Expected index 3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 30: Touch task completed, result=3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 30: Correct touch detected, giving food reward
+TIMESTAMP - events - INFO - Took 0.02 seconds to give 45.0 amount of wet food
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 30: Food reward completed
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 30: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 30: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 31 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 31: Selected touch pad 4
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 31: Sending touch task to pad 4
+TIMESTAMP - events - INFO - correct touch event. Recieved touch on index 4 with latency 0.02. Expected index 4
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 31: Touch task completed, result=4
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 31: Correct touch detected, giving food reward
+TIMESTAMP - events - INFO - Took 0.02 seconds to give 45.0 amount of wet food
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 31: Food reward completed
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 31: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 31: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 32 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 32: Selected touch pad 2
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 32: Sending touch task to pad 2
+TIMESTAMP - events - INFO - correct touch event. Recieved touch on index 2 with latency 0.03. Expected index 2
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 32: Touch task completed, result=2
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 32: Correct touch detected, giving food reward
+TIMESTAMP - events - INFO - Took 0.02 seconds to give 45.0 amount of wet food
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 32: Food reward completed
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 32: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 32: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 33 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 33: Selected touch pad 0
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 33: Sending touch task to pad 0
+TIMESTAMP - events - INFO - correct touch event. Recieved touch on index 0 with latency 0.01. Expected index 0
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 33: Touch task completed, result=0
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 33: Correct touch detected, giving food reward
+TIMESTAMP - events - INFO - Took 0.02 seconds to give 45.0 amount of wet food
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 33: Food reward completed
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 33: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 33: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 34 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 34: Selected touch pad 0
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 34: Sending touch task to pad 0
+TIMESTAMP - events - INFO - correct touch event. Recieved touch on index 0 with latency 0.01. Expected index 0
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 34: Touch task completed, result=0
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 34: Correct touch detected, giving food reward
+TIMESTAMP - events - INFO - Took 0.01 seconds to give 45.0 amount of wet food
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 34: Food reward completed
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 34: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 34: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 35 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 35: Selected touch pad 4
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 35: Sending touch task to pad 4
+TIMESTAMP - events - INFO - correct touch event. Recieved touch on index 4 with latency 0.02. Expected index 4
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 35: Touch task completed, result=4
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 35: Correct touch detected, giving food reward
+TIMESTAMP - events - INFO - Took 0.01 seconds to give 45.0 amount of wet food
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 35: Food reward completed
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 35: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 35: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 36 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 36: Selected touch pad 0
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 36: Sending touch task to pad 0
+TIMESTAMP - events - INFO - incorrect touch event. Recieved touch on index 2 with latency 0.03. Expected index 0
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 36: Touch task completed, result=2
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 36: Incorrect or no touch (expected 0, got 2), no punishment in training mode
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 36: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 36: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 37 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 37: Selected touch pad 4
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 37: Sending touch task to pad 4
+TIMESTAMP - events - INFO - correct touch event. Recieved touch on index 4 with latency 0.02. Expected index 4
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 37: Touch task completed, result=4
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 37: Correct touch detected, giving food reward
+TIMESTAMP - events - INFO - Took 0.01 seconds to give 45.0 amount of wet food
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 37: Food reward completed
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 37: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 37: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 38 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 38: Selected touch pad 4
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 38: Sending touch task to pad 4
+TIMESTAMP - events - INFO - correct touch event. Recieved touch on index 4 with latency 0.01. Expected index 4
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 38: Touch task completed, result=4
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 38: Correct touch detected, giving food reward
+TIMESTAMP - events - INFO - Took 0.02 seconds to give 45.0 amount of wet food
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 38: Food reward completed
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 38: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 38: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 39 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 39: Selected touch pad 3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 39: Sending touch task to pad 3
+TIMESTAMP - events - INFO - correct touch event. Recieved touch on index 3 with latency 0.03. Expected index 3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 39: Touch task completed, result=3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 39: Correct touch detected, giving food reward
+TIMESTAMP - events - INFO - Took 0.01 seconds to give 45.0 amount of wet food
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 39: Food reward completed
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 39: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 39: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 40 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 40: Selected touch pad 1
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 40: Sending touch task to pad 1
+TIMESTAMP - events - INFO - incorrect touch event. Recieved touch on index 4 with latency 0.01. Expected index 1
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 40: Touch task completed, result=4
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 40: Incorrect or no touch (expected 1, got 4), no punishment in training mode
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 40: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 40: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 41 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 41: Selected touch pad 3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 41: Sending touch task to pad 3
+TIMESTAMP - events - INFO - correct touch event. Recieved touch on index 3 with latency 0.03. Expected index 3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 41: Touch task completed, result=3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 41: Correct touch detected, giving food reward
+TIMESTAMP - events - INFO - Took 0.01 seconds to give 45.0 amount of wet food
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 41: Food reward completed
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 41: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 41: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 42 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 42: Selected touch pad 3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 42: Sending touch task to pad 3
+TIMESTAMP - events - INFO - incorrect touch event. Recieved touch on index 0 with latency 0.02. Expected index 3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 42: Touch task completed, result=0
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 42: Incorrect or no touch (expected 3, got 0), no punishment in training mode
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 42: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 42: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 43 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 43: Selected touch pad 0
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 43: Sending touch task to pad 0
+TIMESTAMP - events - INFO - correct touch event. Recieved touch on index 0 with latency 0.02. Expected index 0
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 43: Touch task completed, result=0
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 43: Correct touch detected, giving food reward
+TIMESTAMP - events - INFO - Took 0.02 seconds to give 45.0 amount of wet food
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 43: Food reward completed
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 43: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 43: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 44 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 44: Selected touch pad 4
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 44: Sending touch task to pad 4
+TIMESTAMP - events - INFO - correct touch event. Recieved touch on index 4 with latency 0.02. Expected index 4
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 44: Touch task completed, result=4
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 44: Correct touch detected, giving food reward
+TIMESTAMP - events - INFO - Took 0.02 seconds to give 45.0 amount of wet food
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 44: Food reward completed
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 44: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 44: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 45 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 45: Selected touch pad 4
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 45: Sending touch task to pad 4
+TIMESTAMP - events - INFO - correct touch event. Recieved touch on index 4 with latency 0.02. Expected index 4
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 45: Touch task completed, result=4
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 45: Correct touch detected, giving food reward
+TIMESTAMP - events - INFO - Took 0.01 seconds to give 45.0 amount of wet food
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 45: Food reward completed
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 45: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 45: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 46 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 46: Selected touch pad 2
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 46: Sending touch task to pad 2
+TIMESTAMP - events - INFO - correct touch event. Recieved touch on index 2 with latency 0.02. Expected index 2
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 46: Touch task completed, result=2
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 46: Correct touch detected, giving food reward
+TIMESTAMP - events - INFO - Took 0.01 seconds to give 45.0 amount of wet food
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 46: Food reward completed
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 46: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 46: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 47 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 47: Selected touch pad 4
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 47: Sending touch task to pad 4
+TIMESTAMP - events - INFO - correct touch event. Recieved touch on index 4 with latency 0.02. Expected index 4
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 47: Touch task completed, result=4
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 47: Correct touch detected, giving food reward
+TIMESTAMP - events - INFO - Took 0.02 seconds to give 45.0 amount of wet food
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 47: Food reward completed
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 47: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 47: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 48 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 48: Selected touch pad 0
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 48: Sending touch task to pad 0
+TIMESTAMP - events - INFO - incorrect touch event. Recieved touch on index 2 with latency 0.02. Expected index 0
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 48: Touch task completed, result=2
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 48: Incorrect or no touch (expected 0, got 2), no punishment in training mode
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 48: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 48: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 49 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 49: Selected touch pad 3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 49: Sending touch task to pad 3
+TIMESTAMP - events - INFO - correct touch event. Recieved touch on index 3 with latency 0.02. Expected index 3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 49: Touch task completed, result=3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 49: Correct touch detected, giving food reward
+TIMESTAMP - events - INFO - Took 0.01 seconds to give 45.0 amount of wet food
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 49: Food reward completed
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 49: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 49: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 50 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 50: Selected touch pad 3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 50: Sending touch task to pad 3
+TIMESTAMP - events - INFO - correct touch event. Recieved touch on index 3 with latency 0.03. Expected index 3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 50: Touch task completed, result=3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 50: Correct touch detected, giving food reward
+TIMESTAMP - events - INFO - Took 0.01 seconds to give 45.0 amount of wet food
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 50: Food reward completed
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 50: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 50: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 51 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 51: Selected touch pad 4
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 51: Sending touch task to pad 4
+TIMESTAMP - events - INFO - correct touch event. Recieved touch on index 4 with latency 0.03. Expected index 4
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 51: Touch task completed, result=4
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 51: Correct touch detected, giving food reward
+TIMESTAMP - events - INFO - Took 0.01 seconds to give 45.0 amount of wet food
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 51: Food reward completed
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 51: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 51: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 52 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 52: Selected touch pad 2
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 52: Sending touch task to pad 2
+TIMESTAMP - events - INFO - correct touch event. Recieved touch on index 2 with latency 0.01. Expected index 2
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 52: Touch task completed, result=2
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 52: Correct touch detected, giving food reward
+TIMESTAMP - events - INFO - Took 0.02 seconds to give 45.0 amount of wet food
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 52: Food reward completed
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 52: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 52: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 53 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 53: Selected touch pad 3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 53: Sending touch task to pad 3
+TIMESTAMP - events - INFO - correct touch event. Recieved touch on index 3 with latency 0.03. Expected index 3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 53: Touch task completed, result=3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 53: Correct touch detected, giving food reward
+TIMESTAMP - events - INFO - Took 0.01 seconds to give 45.0 amount of wet food
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 53: Food reward completed
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 53: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 53: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 54 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 54: Selected touch pad 2
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 54: Sending touch task to pad 2
+TIMESTAMP - events - INFO - incorrect touch event. Recieved touch on index 4 with latency 0.01. Expected index 2
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 54: Touch task completed, result=4
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 54: Incorrect or no touch (expected 2, got 4), no punishment in training mode
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 54: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 54: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 55 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 55: Selected touch pad 3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 55: Sending touch task to pad 3
+TIMESTAMP - events - INFO - correct touch event. Recieved touch on index 3 with latency 0.02. Expected index 3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 55: Touch task completed, result=3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 55: Correct touch detected, giving food reward
+TIMESTAMP - events - INFO - Took 0.02 seconds to give 45.0 amount of wet food
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 55: Food reward completed
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 55: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 55: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 56 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 56: Selected touch pad 2
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 56: Sending touch task to pad 2
+TIMESTAMP - events - INFO - correct touch event. Recieved touch on index 2 with latency 0.03. Expected index 2
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 56: Touch task completed, result=2
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 56: Correct touch detected, giving food reward
+TIMESTAMP - events - INFO - Took 0.02 seconds to give 45.0 amount of wet food
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 56: Food reward completed
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 56: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 56: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 57 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 57: Selected touch pad 3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 57: Sending touch task to pad 3
+TIMESTAMP - events - INFO - correct touch event. Recieved touch on index 3 with latency 0.01. Expected index 3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 57: Touch task completed, result=3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 57: Correct touch detected, giving food reward
+TIMESTAMP - events - INFO - Took 0.01 seconds to give 45.0 amount of wet food
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 57: Food reward completed
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 57: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 57: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 58 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 58: Selected touch pad 3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 58: Sending touch task to pad 3
+TIMESTAMP - events - INFO - correct touch event. Recieved touch on index 3 with latency 0.01. Expected index 3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 58: Touch task completed, result=3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 58: Correct touch detected, giving food reward
+TIMESTAMP - events - INFO - Took 0.02 seconds to give 45.0 amount of wet food
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 58: Food reward completed
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 58: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 58: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 59 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 59: Selected touch pad 2
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 59: Sending touch task to pad 2
+TIMESTAMP - events - INFO - incorrect touch event. Recieved touch on index 4 with latency 0.02. Expected index 2
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 59: Touch task completed, result=4
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 59: Incorrect or no touch (expected 2, got 4), no punishment in training mode
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 59: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 59: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 60 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 60: Selected touch pad 4
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 60: Sending touch task to pad 4
+TIMESTAMP - events - INFO - incorrect touch event. Recieved touch on index 2 with latency 0.02. Expected index 4
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 60: Touch task completed, result=2
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 60: Incorrect or no touch (expected 4, got 2), no punishment in training mode
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 60: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 60: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 61 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 61: Selected touch pad 1
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 61: Sending touch task to pad 1
+TIMESTAMP - events - INFO - correct touch event. Recieved touch on index 1 with latency 0.02. Expected index 1
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 61: Touch task completed, result=1
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 61: Correct touch detected, giving food reward
+TIMESTAMP - events - INFO - Took 0.02 seconds to give 45.0 amount of wet food
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 61: Food reward completed
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 61: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 61: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 62 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 62: Selected touch pad 4
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 62: Sending touch task to pad 4
+TIMESTAMP - events - INFO - correct touch event. Recieved touch on index 4 with latency 0.01. Expected index 4
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 62: Touch task completed, result=4
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 62: Correct touch detected, giving food reward
+TIMESTAMP - events - INFO - Took 0.02 seconds to give 45.0 amount of wet food
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 62: Food reward completed
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 62: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 62: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 63 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 63: Selected touch pad 0
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 63: Sending touch task to pad 0
+TIMESTAMP - events - INFO - incorrect touch event. Recieved touch on index 3 with latency 0.01. Expected index 0
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 63: Touch task completed, result=3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 63: Incorrect or no touch (expected 0, got 3), no punishment in training mode
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 63: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 63: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 64 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 64: Selected touch pad 1
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 64: Sending touch task to pad 1
+TIMESTAMP - events - INFO - correct touch event. Recieved touch on index 1 with latency 0.02. Expected index 1
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 64: Touch task completed, result=1
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 64: Correct touch detected, giving food reward
+TIMESTAMP - events - INFO - Took 0.02 seconds to give 45.0 amount of wet food
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 64: Food reward completed
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 64: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 64: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 65 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 65: Selected touch pad 0
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 65: Sending touch task to pad 0
+TIMESTAMP - events - INFO - correct touch event. Recieved touch on index 0 with latency 0.02. Expected index 0
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 65: Touch task completed, result=0
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 65: Correct touch detected, giving food reward
+TIMESTAMP - events - INFO - Took 0.01 seconds to give 45.0 amount of wet food
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 65: Food reward completed
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 65: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 65: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 66 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 66: Selected touch pad 3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 66: Sending touch task to pad 3
+TIMESTAMP - events - INFO - correct touch event. Recieved touch on index 3 with latency 0.02. Expected index 3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 66: Touch task completed, result=3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 66: Correct touch detected, giving food reward
+TIMESTAMP - events - INFO - Took 0.02 seconds to give 45.0 amount of wet food
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 66: Food reward completed
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 66: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 66: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 67 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 67: Selected touch pad 0
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 67: Sending touch task to pad 0
+TIMESTAMP - events - INFO - incorrect touch event. Recieved touch on index 4 with latency 0.02. Expected index 0
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 67: Touch task completed, result=4
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 67: Incorrect or no touch (expected 0, got 4), no punishment in training mode
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 67: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 67: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 68 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 68: Selected touch pad 2
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 68: Sending touch task to pad 2
+TIMESTAMP - events - INFO - correct touch event. Recieved touch on index 2 with latency 0.03. Expected index 2
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 68: Touch task completed, result=2
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 68: Correct touch detected, giving food reward
+TIMESTAMP - events - INFO - Took 0.01 seconds to give 45.0 amount of wet food
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 68: Food reward completed
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 68: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 68: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 69 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 69: Selected touch pad 4
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 69: Sending touch task to pad 4
+TIMESTAMP - events - INFO - correct touch event. Recieved touch on index 4 with latency 0.02. Expected index 4
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 69: Touch task completed, result=4
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 69: Correct touch detected, giving food reward
+TIMESTAMP - events - INFO - Took 0.01 seconds to give 45.0 amount of wet food
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 69: Food reward completed
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 69: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 69: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 70 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 70: Selected touch pad 4
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 70: Sending touch task to pad 4
+TIMESTAMP - events - INFO - correct touch event. Recieved touch on index 4 with latency 0.02. Expected index 4
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 70: Touch task completed, result=4
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 70: Correct touch detected, giving food reward
+TIMESTAMP - events - INFO - Took 0.01 seconds to give 45.0 amount of wet food
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 70: Food reward completed
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 70: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 70: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 71 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 71: Selected touch pad 3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 71: Sending touch task to pad 3
+TIMESTAMP - events - INFO - correct touch event. Recieved touch on index 3 with latency 0.01. Expected index 3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 71: Touch task completed, result=3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 71: Correct touch detected, giving food reward
+TIMESTAMP - events - INFO - Took 0.01 seconds to give 45.0 amount of wet food
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 71: Food reward completed
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 71: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 71: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 72 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 72: Selected touch pad 3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 72: Sending touch task to pad 3
+TIMESTAMP - events - INFO - incorrect touch event. Recieved touch on index 1 with latency 0.03. Expected index 3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 72: Touch task completed, result=1
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 72: Incorrect or no touch (expected 3, got 1), no punishment in training mode
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 72: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 72: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 73 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 73: Selected touch pad 3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 73: Sending touch task to pad 3
+TIMESTAMP - events - INFO - correct touch event. Recieved touch on index 3 with latency 0.01. Expected index 3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 73: Touch task completed, result=3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 73: Correct touch detected, giving food reward
+TIMESTAMP - events - INFO - Took 0.01 seconds to give 45.0 amount of wet food
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 73: Food reward completed
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 73: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 73: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 74 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 74: Selected touch pad 2
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 74: Sending touch task to pad 2
+TIMESTAMP - events - INFO - correct touch event. Recieved touch on index 2 with latency 0.02. Expected index 2
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 74: Touch task completed, result=2
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 74: Correct touch detected, giving food reward
+TIMESTAMP - events - INFO - Took 0.01 seconds to give 45.0 amount of wet food
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 74: Food reward completed
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 74: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 74: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 75 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 75: Selected touch pad 3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 75: Sending touch task to pad 3
+TIMESTAMP - events - INFO - incorrect touch event. Recieved touch on index 4 with latency 0.02. Expected index 3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 75: Touch task completed, result=4
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 75: Incorrect or no touch (expected 3, got 4), no punishment in training mode
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 75: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 75: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 76 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 76: Selected touch pad 1
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 76: Sending touch task to pad 1
+TIMESTAMP - events - INFO - correct touch event. Recieved touch on index 1 with latency 0.02. Expected index 1
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 76: Touch task completed, result=1
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 76: Correct touch detected, giving food reward
+TIMESTAMP - events - INFO - Took 0.01 seconds to give 45.0 amount of wet food
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 76: Food reward completed
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 76: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 76: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 77 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 77: Selected touch pad 4
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 77: Sending touch task to pad 4
+TIMESTAMP - events - INFO - correct touch event. Recieved touch on index 4 with latency 0.03. Expected index 4
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 77: Touch task completed, result=4
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 77: Correct touch detected, giving food reward
+TIMESTAMP - events - INFO - Took 0.01 seconds to give 45.0 amount of wet food
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 77: Food reward completed
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 77: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 77: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 78 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 78: Selected touch pad 3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 78: Sending touch task to pad 3
+TIMESTAMP - events - INFO - correct touch event. Recieved touch on index 3 with latency 0.02. Expected index 3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 78: Touch task completed, result=3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 78: Correct touch detected, giving food reward
+TIMESTAMP - events - INFO - Took 0.02 seconds to give 45.0 amount of wet food
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 78: Food reward completed
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 78: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 78: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 79 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 79: Selected touch pad 3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 79: Sending touch task to pad 3
+TIMESTAMP - events - INFO - correct touch event. Recieved touch on index 3 with latency 0.02. Expected index 3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 79: Touch task completed, result=3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 79: Correct touch detected, giving food reward
+TIMESTAMP - events - INFO - Took 0.01 seconds to give 45.0 amount of wet food
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 79: Food reward completed
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 79: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 79: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 80 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 80: Selected touch pad 0
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 80: Sending touch task to pad 0
+TIMESTAMP - events - INFO - correct touch event. Recieved touch on index 0 with latency 0.02. Expected index 0
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 80: Touch task completed, result=0
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 80: Correct touch detected, giving food reward
+TIMESTAMP - events - INFO - Took 0.01 seconds to give 45.0 amount of wet food
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 80: Food reward completed
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 80: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 80: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 81 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 81: Selected touch pad 0
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 81: Sending touch task to pad 0
+TIMESTAMP - events - INFO - correct touch event. Recieved touch on index 0 with latency 0.02. Expected index 0
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 81: Touch task completed, result=0
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 81: Correct touch detected, giving food reward
+TIMESTAMP - events - INFO - Took 0.02 seconds to give 45.0 amount of wet food
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 81: Food reward completed
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 81: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 81: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 82 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 82: Selected touch pad 2
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 82: Sending touch task to pad 2
+TIMESTAMP - events - INFO - correct touch event. Recieved touch on index 2 with latency 0.01. Expected index 2
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 82: Touch task completed, result=2
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 82: Correct touch detected, giving food reward
+TIMESTAMP - events - INFO - Took 0.01 seconds to give 45.0 amount of wet food
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 82: Food reward completed
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 82: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 82: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 83 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 83: Selected touch pad 3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 83: Sending touch task to pad 3
+TIMESTAMP - events - INFO - correct touch event. Recieved touch on index 3 with latency 0.01. Expected index 3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 83: Touch task completed, result=3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 83: Correct touch detected, giving food reward
+TIMESTAMP - events - INFO - Took 0.02 seconds to give 45.0 amount of wet food
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 83: Food reward completed
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 83: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 83: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 84 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 84: Selected touch pad 0
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 84: Sending touch task to pad 0
+TIMESTAMP - events - INFO - incorrect touch event. Recieved touch on index 1 with latency 0.03. Expected index 0
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 84: Touch task completed, result=1
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 84: Incorrect or no touch (expected 0, got 1), no punishment in training mode
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 84: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 84: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 85 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 85: Selected touch pad 2
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 85: Sending touch task to pad 2
+TIMESTAMP - events - INFO - incorrect touch event. Recieved touch on index 3 with latency 0.02. Expected index 2
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 85: Touch task completed, result=3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 85: Incorrect or no touch (expected 2, got 3), no punishment in training mode
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 85: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 85: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 86 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 86: Selected touch pad 3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 86: Sending touch task to pad 3
+TIMESTAMP - events - INFO - incorrect touch event. Recieved touch on index 2 with latency 0.03. Expected index 3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 86: Touch task completed, result=2
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 86: Incorrect or no touch (expected 3, got 2), no punishment in training mode
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 86: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 86: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 87 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 87: Selected touch pad 0
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 87: Sending touch task to pad 0
+TIMESTAMP - events - INFO - correct touch event. Recieved touch on index 0 with latency 0.02. Expected index 0
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 87: Touch task completed, result=0
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 87: Correct touch detected, giving food reward
+TIMESTAMP - events - INFO - Took 0.01 seconds to give 45.0 amount of wet food
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 87: Food reward completed
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 87: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 87: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 88 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 88: Selected touch pad 3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 88: Sending touch task to pad 3
+TIMESTAMP - events - INFO - correct touch event. Recieved touch on index 3 with latency 0.02. Expected index 3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 88: Touch task completed, result=3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 88: Correct touch detected, giving food reward
+TIMESTAMP - events - INFO - Took 0.01 seconds to give 45.0 amount of wet food
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 88: Food reward completed
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 88: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 88: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 89 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 89: Selected touch pad 3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 89: Sending touch task to pad 3
+TIMESTAMP - events - INFO - correct touch event. Recieved touch on index 3 with latency 0.02. Expected index 3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 89: Touch task completed, result=3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 89: Correct touch detected, giving food reward
+TIMESTAMP - events - INFO - Took 0.01 seconds to give 45.0 amount of wet food
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 89: Food reward completed
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 89: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 89: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 90 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 90: Selected touch pad 3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 90: Sending touch task to pad 3
+TIMESTAMP - events - INFO - correct touch event. Recieved touch on index 3 with latency 0.02. Expected index 3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 90: Touch task completed, result=3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 90: Correct touch detected, giving food reward
+TIMESTAMP - events - INFO - Took 0.02 seconds to give 45.0 amount of wet food
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 90: Food reward completed
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 90: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 90: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 91 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 91: Selected touch pad 0
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 91: Sending touch task to pad 0
+TIMESTAMP - events - INFO - correct touch event. Recieved touch on index 0 with latency 0.02. Expected index 0
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 91: Touch task completed, result=0
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 91: Correct touch detected, giving food reward
+TIMESTAMP - events - INFO - Took 0.02 seconds to give 45.0 amount of wet food
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 91: Food reward completed
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 91: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 91: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 92 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 92: Selected touch pad 4
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 92: Sending touch task to pad 4
+TIMESTAMP - events - INFO - correct touch event. Recieved touch on index 4 with latency 0.03. Expected index 4
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 92: Touch task completed, result=4
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 92: Correct touch detected, giving food reward
+TIMESTAMP - events - INFO - Took 0.01 seconds to give 45.0 amount of wet food
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 92: Food reward completed
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 92: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 92: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 93 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 93: Selected touch pad 0
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 93: Sending touch task to pad 0
+TIMESTAMP - events - INFO - correct touch event. Recieved touch on index 0 with latency 0.03. Expected index 0
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 93: Touch task completed, result=0
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 93: Correct touch detected, giving food reward
+TIMESTAMP - events - INFO - Took 0.02 seconds to give 45.0 amount of wet food
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 93: Food reward completed
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 93: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 93: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 94 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 94: Selected touch pad 3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 94: Sending touch task to pad 3
+TIMESTAMP - events - INFO - incorrect touch event. Recieved touch on index 2 with latency 0.01. Expected index 3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 94: Touch task completed, result=2
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 94: Incorrect or no touch (expected 3, got 2), no punishment in training mode
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 94: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 94: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 95 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 95: Selected touch pad 0
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 95: Sending touch task to pad 0
+TIMESTAMP - events - INFO - correct touch event. Recieved touch on index 0 with latency 0.02. Expected index 0
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 95: Touch task completed, result=0
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 95: Correct touch detected, giving food reward
+TIMESTAMP - events - INFO - Took 0.02 seconds to give 45.0 amount of wet food
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 95: Food reward completed
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 95: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 95: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 96 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 96: Selected touch pad 2
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 96: Sending touch task to pad 2
+TIMESTAMP - events - INFO - correct touch event. Recieved touch on index 2 with latency 0.02. Expected index 2
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 96: Touch task completed, result=2
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 96: Correct touch detected, giving food reward
+TIMESTAMP - events - INFO - Took 0.02 seconds to give 45.0 amount of wet food
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 96: Food reward completed
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 96: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 96: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 97 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 97: Selected touch pad 2
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 97: Sending touch task to pad 2
+TIMESTAMP - events - INFO - incorrect touch event. Recieved touch on index 3 with latency 0.03. Expected index 2
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 97: Touch task completed, result=3
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 97: Incorrect or no touch (expected 2, got 3), no punishment in training mode
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 97: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 97: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 98 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 98: Selected touch pad 1
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 98: Sending touch task to pad 1
+TIMESTAMP - events - INFO - correct touch event. Recieved touch on index 1 with latency 0.03. Expected index 1
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 98: Touch task completed, result=1
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 98: Correct touch detected, giving food reward
+TIMESTAMP - events - INFO - Took 0.02 seconds to give 45.0 amount of wet food
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 98: Food reward completed
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 98: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 98: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 99 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 99: Selected touch pad 2
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 99: Sending touch task to pad 2
+TIMESTAMP - events - INFO - incorrect touch event. Recieved touch on index 0 with latency 0.02. Expected index 2
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 99: Touch task completed, result=0
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 99: Incorrect or no touch (expected 2, got 0), no punishment in training mode
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 99: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 99: Inter-trial interval completed
+TIMESTAMP - events - INFO - Started trial 100 of 100
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 100: Selected touch pad 4
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 100: Sending touch task to pad 4
+TIMESTAMP - events - INFO - incorrect touch event. Recieved touch on index 2 with latency 0.01. Expected index 4
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 100: Touch task completed, result=2
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 100: Incorrect or no touch (expected 4, got 2), no punishment in training mode
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 100: Starting inter-trial interval of 0.01 seconds
+TIMESTAMP - FakeTaskScriptAPI - DEBUG - inter trial interval 0.01 (actual wait 0.01)
+TIMESTAMP - FakeTaskScriptAPI - TRACE - Trial 100: Inter-trial interval completed
+TIMESTAMP - FakeTaskScriptAPI - TRACE - All trials completed, script finishing
+TIMESTAMP - events - INFO - session_02_training finished

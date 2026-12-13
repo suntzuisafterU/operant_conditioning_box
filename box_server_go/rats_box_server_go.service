@@ -1,0 +1,23 @@
+[Unit]
+Description=RATS Box Server (Go) - HTTP control server for RATS behavioral testing boxes
+Documentation=https://github.com/your-org/RATS
+After=network.target
+
+[Service]
+Type=simple
+User=pi
+WorkingDirectory=/home/pi/RATS
+
+# Run the installed Go binary directly.
+ExecStart=/usr/local/bin/rats_server --host 0.0.0.0 --port 8000 --script-path /home/pi/RATS/src/main_box_control.py
+
+# Restart policy
+Restart=always
+RestartSec=10
+
+# Logging
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

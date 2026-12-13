@@ -1,0 +1,8 @@
+go 1.25.6
+
+use (
+	./box_server_go
+	./cli_client_go
+	./event_log_parsing_go
+	./gui_client_go
+)

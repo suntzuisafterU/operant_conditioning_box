@@ -1,0 +1,3 @@
+TIMESTAMP - asyncio - DEBUG - Using selector: EpollSelector
+TIMESTAMP - events - INFO - House light turned on
+TIMESTAMP - events - INFO - House light turned off

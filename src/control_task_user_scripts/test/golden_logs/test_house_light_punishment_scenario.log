@@ -1,0 +1,4 @@
+TIMESTAMP - asyncio - DEBUG - Using selector: EpollSelector
+TIMESTAMP - events - INFO - incorrect touch event. Recieved touch on index 3 with latency 0.01. Expected index 2
+TIMESTAMP - events - INFO - House light turned on
+TIMESTAMP - events - INFO - House light turned off
