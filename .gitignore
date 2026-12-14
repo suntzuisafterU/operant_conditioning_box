@@ -44,3 +44,7 @@ gui_client_go/SDKs/
 
 # Copyrighted papers — do not redistribute
 docs/papers/
+
+# mac os junk
+**/.DS_Store
+
